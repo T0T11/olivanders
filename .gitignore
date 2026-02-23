@@ -1,0 +1,24 @@
+# Entorno virtual de uv
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Editor configs
+.vscode/
+.idea/
+
+# Tests
+.coverage
+pytest_cache/
+
+# Distribución
+build/
+dist/
+*.egg-info/
